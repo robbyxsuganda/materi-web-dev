@@ -1,0 +1,20 @@
+---
+import QuizComponent from "@/components/react/Quiz";
+import Layout from "@/layouts/Layout.astro";
+import { type IQuestions, getQuestions } from "@/models/index";
+
+const questions = (await getQuestions()) as IQuestions;
+---
+
+<script>
+  import { persistUserId } from "@/stores";
+  import { navigate } from "astro:transitions/client";
+
+  if (persistUserId.get() === "") {
+    navigate("/");
+  }
+</script>
+
+<Layout>
+  <QuizComponent client:load questions={questions} />
+</Layout>

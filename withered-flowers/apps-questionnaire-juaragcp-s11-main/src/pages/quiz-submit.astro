@@ -1,0 +1,17 @@
+---
+import QuizSubmitComponent from "@/components/react/QuizSubmit";
+import Layout from "@/layouts/Layout.astro";
+---
+
+<script>
+  import { persistUserId } from "@/stores";
+  import { navigate } from "astro:transitions/client";
+
+  if (persistUserId.get() === "") {
+    navigate("/");
+  }
+</script>
+
+<Layout>
+  <QuizSubmitComponent client:load />
+</Layout>

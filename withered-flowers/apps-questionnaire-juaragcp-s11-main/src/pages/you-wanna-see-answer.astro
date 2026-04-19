@@ -1,0 +1,61 @@
+---
+import "@fontsource-variable/nunito";
+import "@/styles/global.css";
+import { ClientRouter } from "astro:transitions";
+import { Icon } from "astro-icon/components";
+
+import FloatingActionButton from "@/components/react/FloatingActionButton";
+import { type IQuestionChoice, type IQuestions, getQuestions } from "@/models/index";
+
+import { IS_ENDED } from "astro:env/server";
+
+// Fetch questions with correct answers
+const questions = (await getQuestions(true)) as IQuestions;
+
+if (!IS_ENDED) {
+  return Astro.redirect("/");
+}
+
+export const prerender = true;
+---
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="generator" content={Astro.generator} />
+    <title>Answers - JuaraGCP S11 Teaser Quiz</title>
+    <ClientRouter />
+  </head>
+
+  <body class="min-h-screen relative">
+    <main
+      class="p-4 mx-auto w-full lg:w-3/4 min-h-screen flex flex-col items-center justify-center font-primary"
+    >
+      <h1 class="text-3xl font-semibold mb-4">Quiz Answers</h1>
+      <div class="columns-1 sm:columns-2 md:columns-3 gap-4 space-y-0 w-full">
+        {
+          questions.map((question) => (
+            <div class="p-4 border rounded-lg bg-white shadow-md break-inside-avoid mb-4 hover:bg-gray-200 transition-colors duration-300">
+              <h2 class="text-xl font-medium mb-2">{question.question}</h2>
+              <div class="space-y-2">
+                <p class="font-semibold">Correct Answer:</p>
+                <ul class="list-disc list-inside">
+                  {(question.correct_answer as IQuestionChoice[]).map((answer) => (
+                    <li>{answer.value}</li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+          ))
+        }
+      </div>
+    </main>
+
+    <!-- FAB Component -->
+    <FloatingActionButton client:load>
+      <Icon name="mdi:help-circle" class="w-6 h-6" />
+    </FloatingActionButton>
+  </body>
+</html>

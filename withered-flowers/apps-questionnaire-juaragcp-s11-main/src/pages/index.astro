@@ -1,0 +1,14 @@
+---
+import Disclaimer from "@/components/Disclaimer.astro";
+import Layout from "@/layouts/Layout.astro";
+
+import { IS_ENDED } from "astro:env/server";
+
+if (IS_ENDED) {
+  return Astro.redirect("/you-wanna-see-answer");
+}
+---
+
+<Layout>
+  <Disclaimer />
+</Layout>

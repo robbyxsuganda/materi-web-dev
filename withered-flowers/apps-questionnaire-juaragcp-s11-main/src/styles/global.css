@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+/* Create variable text color primary using #fefefe */
+@theme {
+	/* Cornsilk + Pale Pink + Alice Blue Pastel Color Palette */
+	--color-primary: #e8dff5;
+	--color-primary-accent: #fce1e4;
+	--color-secondary: #fcf4dd;
+	--color-secondary-accent: #ddedea;
+	--color-tertiary: #daeaf6;
+
+	--font-primary: "Nunito Variable", sans-serif;
+}
+
+.no-copy {
+	-webkit-user-select: none;
+	-moz-user-select: none;
+	-ms-user-select: none;
+	user-select: none;
+}

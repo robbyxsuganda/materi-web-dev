@@ -1,0 +1,10 @@
+---
+import EmailForm from "@/components/react/EmailForm";
+import Layout from "@/layouts/Layout.astro";
+---
+
+<Layout>
+  <h1 class="text-3xl font-semibold">Before You Start</h1>
+  <h2 class="text-large">Please tell me who you are</h2>
+  <EmailForm client:load />
+</Layout>

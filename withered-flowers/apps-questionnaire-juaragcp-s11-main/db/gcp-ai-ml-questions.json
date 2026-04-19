@@ -1,0 +1,526 @@
+[
+	{
+		"question": "Which of these is Google's latest and most capable AI model that powers various AI services on Google Cloud Platform?",
+		"type": "multiple_choice",
+		"required": true,
+		"choices": [
+			{ "type": "text", "value": "Gemini" },
+			{ "type": "text", "value": "BERT" },
+			{ "type": "text", "value": "T5" },
+			{ "type": "text", "value": "PaLM" }
+		],
+		"media": "https://imagedelivery.net/K11gkZF3xaVyYzFESMdWIQ/e10bea5e-9155-4e5f-6453-6a7495d67f00/full",
+		"correct_answer": [{ "type": "text", "value": "Gemini" }],
+		"explanation": "Gemini is Google's latest and most capable AI model, available in three sizes: Ultra, Pro, and Nano. It powers various AI services on Google Cloud and demonstrates superior performance across text, code, audio, image, and video tasks."
+	},
+	{
+		"question": "Which Google Cloud services are specifically designed for generative AI image creation? (Select all that apply)",
+		"type": "multiple_answers",
+		"required": true,
+		"choices": [
+			{ "type": "text", "value": "Imagen" },
+			{ "type": "text", "value": "ImageFX" },
+			{ "type": "text", "value": "Vision AI" },
+			{ "type": "text", "value": "Cloud Storage" }
+		],
+		"media": "https://www.artificialintelligence-news.com/wp-content/uploads/2024/12/google-veo-imagen-3-generative-ai-models-artificial-intelligence-video-image-generation.png",
+		"correct_answer": [
+			{ "type": "text", "value": "Imagen" },
+			{ "type": "text", "value": "ImageFX" }
+		],
+		"explanation": "Both Imagen and ImageFX are Google Cloud's generative AI services for image creation. Imagen is the underlying model, while ImageFX is the user-friendly interface for creating images from text descriptions."
+	},
+	{
+		"question": "What is Vertex AI's primary purpose in Google Cloud Platform?",
+		"type": "multiple_choice",
+		"required": true,
+		"choices": [
+			{
+				"type": "text",
+				"value": "A unified platform for building, deploying, and scaling ML models"
+			},
+			{
+				"type": "text",
+				"value": "A service for storing machine learning datasets"
+			},
+			{ "type": "text", "value": "A tool for creating virtual machines" },
+			{ "type": "text", "value": "A database for AI applications" }
+		],
+		"media": null,
+		"correct_answer": [
+			{
+				"type": "text",
+				"value": "A unified platform for building, deploying, and scaling ML models"
+			}
+		],
+		"explanation": "Vertex AI is Google Cloud's unified platform that brings AutoML and AI Platform together, providing tools for building, deploying, and scaling ML models."
+	},
+	{
+		"question": "Which features are available in Google Cloud's Vertex AI Workbench? (Select all that apply)",
+		"type": "multiple_answers",
+		"required": true,
+		"choices": [
+			{ "type": "text", "value": "Jupyter Notebooks" },
+			{ "type": "text", "value": "Pre-built ML containers" },
+			{ "type": "text", "value": "Integrated development environment" },
+			{ "type": "text", "value": "Real-time collaboration" }
+		],
+		"media": null,
+		"correct_answer": [
+			{ "type": "text", "value": "Jupyter Notebooks" },
+			{ "type": "text", "value": "Pre-built ML containers" },
+			{ "type": "text", "value": "Integrated development environment" },
+			{ "type": "text", "value": "Real-time collaboration" }
+		],
+		"explanation": "Vertex AI Workbench provides all these features to support ML development, including managed notebooks, pre-built containers, IDE integration, and collaboration tools."
+	},
+	{
+		"question": "What is Google Cloud's Vertex AI Vision used for?",
+		"type": "multiple_choice",
+		"required": true,
+		"choices": [
+			{ "type": "text", "value": "Computer vision and image analysis tasks" },
+			{ "type": "text", "value": "Natural language processing" },
+			{ "type": "text", "value": "Speech recognition" },
+			{ "type": "text", "value": "Time series analysis" }
+		],
+		"media": null,
+		"correct_answer": [
+			{ "type": "text", "value": "Computer vision and image analysis tasks" }
+		],
+		"explanation": "Vertex AI Vision is specifically designed for computer vision tasks, allowing developers to build and deploy computer vision models for image analysis, object detection, and classification."
+	},
+	{
+		"question": "Which Google Cloud AI tools can be used for video analysis and understanding? (Select all that apply)",
+		"type": "multiple_answers",
+		"required": true,
+		"choices": [
+			{ "type": "text", "value": "Video AI" },
+			{ "type": "text", "value": "Vertex AI Video" },
+			{ "type": "text", "value": "Veo" },
+			{ "type": "text", "value": "Cloud Vision API" }
+		],
+		"media": null,
+		"correct_answer": [
+			{ "type": "text", "value": "Video AI" },
+			{ "type": "text", "value": "Vertex AI Video" },
+			{ "type": "text", "value": "Veo" }
+		],
+		"explanation": "Google Cloud offers multiple tools for video analysis: Video AI for general video understanding, Vertex AI Video for custom video ML models, and Veo for advanced video effects and editing."
+	},
+	{
+		"question": "What capabilities does Google Cloud's Gemini API provide? (Select all that apply)",
+		"type": "multiple_answers",
+		"required": true,
+		"choices": [
+			{
+				"type": "text",
+				"value": "Multi-modal understanding (text, images, audio, video)"
+			},
+			{ "type": "text", "value": "Code generation and analysis" },
+			{ "type": "text", "value": "Natural language understanding" },
+			{ "type": "text", "value": "Mathematical reasoning" }
+		],
+		"media": null,
+		"correct_answer": [
+			{
+				"type": "text",
+				"value": "Multi-modal understanding (text, images, audio, video)"
+			},
+			{ "type": "text", "value": "Code generation and analysis" },
+			{ "type": "text", "value": "Natural language understanding" },
+			{ "type": "text", "value": "Mathematical reasoning" }
+		],
+		"explanation": "Gemini API provides comprehensive AI capabilities including multi-modal understanding, code generation, natural language processing, and mathematical reasoning."
+	},
+	{
+		"question": "Which Google Cloud service would you use to create a custom recommendation system?",
+		"type": "multiple_choice",
+		"required": true,
+		"choices": [
+			{ "type": "text", "value": "Vertex AI Matching Engine" },
+			{ "type": "text", "value": "BigQuery ML" },
+			{ "type": "text", "value": "Cloud Storage" },
+			{ "type": "text", "value": "Cloud Spanner" }
+		],
+		"media": null,
+		"correct_answer": [
+			{ "type": "text", "value": "Vertex AI Matching Engine" }
+		],
+		"explanation": "Vertex AI Matching Engine is specifically designed for building recommendation systems and similarity matching at scale."
+	},
+	{
+		"question": "What is Whisk in the context of Google Cloud AI offerings?",
+		"type": "multiple_choice",
+		"required": true,
+		"choices": [
+			{
+				"type": "text",
+				"value": "A tool for mixing and editing AI-generated images"
+			},
+			{ "type": "text", "value": "A natural language processing service" },
+			{
+				"type": "text",
+				"value": "A machine learning model deployment service"
+			},
+			{ "type": "text", "value": "A data preprocessing tool" }
+		],
+		"media": "https://infoteck.solutions/wp-content/uploads/2024/12/google-whisk-1024x548.jpg.webp",
+		"correct_answer": [
+			{
+				"type": "text",
+				"value": "A tool for mixing and editing AI-generated images"
+			}
+		],
+		"explanation": "Whisk is Google Cloud's AI-powered image creation and editing tool that allows users to generate and modify images using AI technology."
+	},
+	{
+		"question": "Which features are available in Google Cloud's Speech-to-Text API? (Select all that apply)",
+		"type": "multiple_answers",
+		"required": true,
+		"choices": [
+			{ "type": "text", "value": "Real-time transcription" },
+			{ "type": "text", "value": "Multiple language support" },
+			{ "type": "text", "value": "Speaker diarization" },
+			{ "type": "text", "value": "Automatic punctuation" }
+		],
+		"media": null,
+		"correct_answer": [
+			{ "type": "text", "value": "Real-time transcription" },
+			{ "type": "text", "value": "Multiple language support" },
+			{ "type": "text", "value": "Speaker diarization" },
+			{ "type": "text", "value": "Automatic punctuation" }
+		],
+		"explanation": "Google Cloud's Speech-to-Text API offers comprehensive features including real-time transcription, multi-language support, speaker identification, and automatic punctuation."
+	},
+	{
+		"question": "Which Google Cloud AI service would you use for natural language processing tasks?",
+		"type": "multiple_choice",
+		"required": true,
+		"choices": [
+			{ "type": "text", "value": "Vertex AI Natural Language" },
+			{ "type": "text", "value": "Cloud Vision API" },
+			{ "type": "text", "value": "Speech-to-Text" },
+			{ "type": "text", "value": "Video Intelligence API" }
+		],
+		"media": null,
+		"correct_answer": [
+			{ "type": "text", "value": "Vertex AI Natural Language" }
+		],
+		"explanation": "Vertex AI Natural Language is specifically designed for natural language processing tasks such as sentiment analysis, entity recognition, and content classification."
+	},
+	{
+		"question": "What are the key features of Google Cloud's AutoML? (Select all that apply)",
+		"type": "multiple_answers",
+		"required": true,
+		"choices": [
+			{ "type": "text", "value": "Automated model training" },
+			{ "type": "text", "value": "Custom model development" },
+			{ "type": "text", "value": "Pre-built APIs" },
+			{ "type": "text", "value": "Model deployment automation" }
+		],
+		"media": null,
+		"correct_answer": [
+			{ "type": "text", "value": "Automated model training" },
+			{ "type": "text", "value": "Custom model development" },
+			{ "type": "text", "value": "Model deployment automation" }
+		],
+		"explanation": "AutoML provides automated model training, custom model development capabilities, and streamlined deployment options for machine learning models."
+	},
+	{
+		"question": "Which Google Cloud service provides AI-powered document processing?",
+		"type": "multiple_choice",
+		"required": true,
+		"choices": [
+			{ "type": "text", "value": "Document AI" },
+			{ "type": "text", "value": "Cloud Storage" },
+			{ "type": "text", "value": "BigQuery" },
+			{ "type": "text", "value": "Cloud Functions" }
+		],
+		"media": null,
+		"correct_answer": [{ "type": "text", "value": "Document AI" }],
+		"explanation": "Document AI is Google Cloud's service for automatically extracting structured data from unstructured documents using AI and ML technologies."
+	},
+	{
+		"question": "What types of models does Vertex AI support? (Select all that apply)",
+		"type": "multiple_answers",
+		"required": true,
+		"choices": [
+			{ "type": "text", "value": "Custom-trained models" },
+			{ "type": "text", "value": "Pre-trained models" },
+			{ "type": "text", "value": "AutoML models" },
+			{ "type": "text", "value": "Third-party models" }
+		],
+		"media": null,
+		"correct_answer": [
+			{ "type": "text", "value": "Custom-trained models" },
+			{ "type": "text", "value": "Pre-trained models" },
+			{ "type": "text", "value": "AutoML models" },
+			{ "type": "text", "value": "Third-party models" }
+		],
+		"explanation": "Vertex AI supports all these model types, providing flexibility in model development and deployment options."
+	},
+	{
+		"question": "Which Google Cloud AI service would you use for real-time object detection in videos?",
+		"type": "multiple_choice",
+		"required": true,
+		"choices": [
+			{ "type": "text", "value": "Video Intelligence API" },
+			{ "type": "text", "value": "Cloud Vision API" },
+			{ "type": "text", "value": "Speech-to-Text API" },
+			{ "type": "text", "value": "Natural Language API" }
+		],
+		"media": null,
+		"correct_answer": [{ "type": "text", "value": "Video Intelligence API" }],
+		"explanation": "Video Intelligence API provides real-time object detection and tracking in videos, along with other video analysis features."
+	},
+	{
+		"question": "What are the capabilities of Google Cloud's Contact Center AI? (Select all that apply)",
+		"type": "multiple_answers",
+		"required": true,
+		"choices": [
+			{ "type": "text", "value": "Virtual agents" },
+			{ "type": "text", "value": "Agent assistance" },
+			{ "type": "text", "value": "Conversation analysis" },
+			{ "type": "text", "value": "Speech recognition" }
+		],
+		"media": null,
+		"correct_answer": [
+			{ "type": "text", "value": "Virtual agents" },
+			{ "type": "text", "value": "Agent assistance" },
+			{ "type": "text", "value": "Conversation analysis" },
+			{ "type": "text", "value": "Speech recognition" }
+		],
+		"explanation": "Contact Center AI provides comprehensive contact center solutions including virtual agents, agent assistance, conversation analysis, and speech recognition."
+	},
+	{
+		"question": "Which Google Cloud service would you use for building and deploying large language models?",
+		"type": "multiple_choice",
+		"required": true,
+		"choices": [
+			{ "type": "text", "value": "Vertex AI" },
+			{ "type": "text", "value": "Cloud Functions" },
+			{ "type": "text", "value": "App Engine" },
+			{ "type": "text", "value": "Cloud Run" }
+		],
+		"media": null,
+		"correct_answer": [{ "type": "text", "value": "Vertex AI" }],
+		"explanation": "Vertex AI provides the infrastructure and tools needed for building, training, and deploying large language models, including access to pre-trained models and custom model development."
+	},
+	{
+		"question": "What features does ImageFX provide? (Select all that apply)",
+		"type": "multiple_answers",
+		"required": true,
+		"choices": [
+			{ "type": "text", "value": "Text-to-image generation" },
+			{ "type": "text", "value": "Image editing" },
+			{ "type": "text", "value": "Style transfer" },
+			{ "type": "text", "value": "Image upscaling" }
+		],
+		"media": null,
+		"correct_answer": [
+			{ "type": "text", "value": "Text-to-image generation" },
+			{ "type": "text", "value": "Image editing" },
+			{ "type": "text", "value": "Style transfer" }
+		],
+		"explanation": "ImageFX is Google Cloud's AI-powered image generation and editing tool that allows users to create images from text descriptions, edit existing images, and apply various styles."
+	},
+	{
+		"question": "Which Google Cloud AI tools can be used for time series forecasting? (Select all that apply)",
+		"type": "multiple_answers",
+		"required": true,
+		"choices": [
+			{ "type": "text", "value": "Vertex AI Forecasting" },
+			{ "type": "text", "value": "BigQuery ML" },
+			{ "type": "text", "value": "AutoML Tables" },
+			{ "type": "text", "value": "Cloud Operations Suite" }
+		],
+		"media": null,
+		"correct_answer": [
+			{ "type": "text", "value": "Vertex AI Forecasting" },
+			{ "type": "text", "value": "BigQuery ML" },
+			{ "type": "text", "value": "AutoML Tables" }
+		],
+		"explanation": "Google Cloud offers multiple tools for time series forecasting, including specialized services in Vertex AI, built-in functions in BigQuery ML, and AutoML Tables capabilities."
+	},
+	{
+		"question": "What is the purpose of Model Garden in Vertex AI?",
+		"type": "multiple_choice",
+		"required": true,
+		"choices": [
+			{
+				"type": "text",
+				"value": "A repository of pre-trained models ready for deployment"
+			},
+			{
+				"type": "text",
+				"value": "A tool for growing machine learning datasets"
+			},
+			{ "type": "text", "value": "A visualization platform for model metrics" },
+			{ "type": "text", "value": "A code repository for ML algorithms" }
+		],
+		"media": null,
+		"correct_answer": [
+			{
+				"type": "text",
+				"value": "A repository of pre-trained models ready for deployment"
+			}
+		],
+		"explanation": "Model Garden is a collection of pre-trained models in Vertex AI that users can easily deploy or fine-tune for their specific use cases."
+	},
+	{
+		"question": "You are tasked with implementing a machine learning pipeline for a large enterprise using Google Cloud Platform. The pipeline needs to handle data preprocessing, model training, and deployment at scale.\n\nYour team has varying levels of ML expertise, and you need to ensure the solution is both powerful and accessible.\n\nWhich sequence of steps and services would you implement for the most effective solution?",
+		"type": "multiple_choice",
+		"required": true,
+		"choices": [
+			{
+				"type": "numbered-list",
+				"value": "1. Set up BigQuery for data storage and preprocessing. 2. Use Vertex AI AutoML for automated model development. 3. Deploy models using Vertex AI Endpoints. 4. Monitor performance with Vertex AI Model Monitoring. 5. Scale with Vertex AI Pipelines."
+			},
+			{
+				"type": "numbered-list",
+				"value": "1. Store data in Cloud Storage. 2. Process data using Dataflow. 3. Train models with custom containers. 4. Deploy on Cloud Functions. 5. Monitor with Cloud Logging."
+			},
+			{
+				"type": "numbered-list",
+				"value": "1. Use Cloud SQL for data storage. 2. Preprocess with Cloud Dataprep. 3. Train models in Jupyter notebooks. 4. Deploy on App Engine. 5. Monitor with Stackdriver."
+			},
+			{
+				"type": "numbered-list",
+				"value": "1. Store data in Firestore. 2. Process with Cloud Functions. 3. Use pre-trained APIs. 4. Deploy on Cloud Run. 5. Monitor with Cloud Trace."
+			}
+		],
+		"media": null,
+		"correct_answer": [
+			{
+				"type": "numbered-list",
+				"value": "1. Set up BigQuery for data storage and preprocessing. 2. Use Vertex AI AutoML for automated model development. 3. Deploy models using Vertex AI Endpoints. 4. Monitor performance with Vertex AI Model Monitoring. 5. Scale with Vertex AI Pipelines."
+			}
+		],
+		"explanation": "This sequence provides the most comprehensive and scalable ML pipeline using Vertex AI's integrated platform, combining powerful data processing with automated ML capabilities and robust monitoring."
+	},
+	{
+		"question": "Your team is developing a complex AI application that needs to process multiple types of data (images, text, and audio) simultaneously. You want to leverage Google Cloud's latest AI capabilities.\n\n<b>The application requirements include:</b>\n\n- Real-time processing of multimedia content<br/>- High accuracy in multi-modal understanding<br/>- Ability to handle code generation and analysis<br/>- Support for multiple programming languages\n\nWhat would be the most effective sequence of steps to implement this solution?",
+		"type": "multiple_choice",
+		"required": true,
+		"choices": [
+			{
+				"type": "numbered-list",
+				"value": "1. Implement Gemini API for multi-modal processing. 2. Set up Vertex AI for custom model training. 3. Use Cloud Run for deployment. 4. Integrate with Cloud Storage for media handling. 5. Implement Cloud Functions for serverless processing."
+			},
+			{
+				"type": "numbered-list",
+				"value": "1. Use separate APIs for each data type. 2. Combine results using Cloud Functions. 3. Store in Cloud Storage. 4. Process with Dataflow. 5. Deploy on Compute Engine."
+			},
+			{
+				"type": "numbered-list",
+				"value": "1. Deploy Vision AI for images. 2. Use Speech-to-Text for audio. 3. Implement Natural Language API for text. 4. Combine with App Engine. 5. Store results in BigQuery."
+			},
+			{
+				"type": "numbered-list",
+				"value": "1. Use AutoML for custom models. 2. Process with Cloud Functions. 3. Store in Cloud SQL. 4. Deploy on GKE. 5. Monitor with Cloud Logging."
+			}
+		],
+		"media": null,
+		"correct_answer": [
+			{
+				"type": "numbered-list",
+				"value": "1. Implement Gemini API for multi-modal processing. 2. Set up Vertex AI for custom model training. 3. Use Cloud Run for deployment. 4. Integrate with Cloud Storage for media handling. 5. Implement Cloud Functions for serverless processing."
+			}
+		],
+		"explanation": "This sequence leverages Gemini's advanced multi-modal capabilities while providing a scalable and serverless architecture for processing various types of data efficiently."
+	},
+	{
+		"question": "You are building a next-generation video editing platform using Google Cloud's AI services. The platform needs to support both automated video enhancement and creative AI-powered effects.\n\n<b>Key requirements include:</b>\n\n- AI-powered video editing capabilities<br/>- Real-time video processing<br/>- Advanced special effects generation<br/>- High-quality output rendering\n\nWhich sequence of implementation steps would provide the most comprehensive solution?",
+		"type": "multiple_choice",
+		"required": true,
+		"choices": [
+			{
+				"type": "numbered-list",
+				"value": "1. Implement Veo for video processing and effects. 2. Use Video Intelligence API for content analysis. 3. Integrate with Vertex AI for custom features. 4. Deploy on Cloud Run for scalability. 5. Use Cloud Storage for video management."
+			},
+			{
+				"type": "numbered-list",
+				"value": "1. Process videos with Cloud Functions. 2. Store in Cloud Storage. 3. Use basic video processing libraries. 4. Deploy on Compute Engine. 5. Implement manual effects."
+			},
+			{
+				"type": "numbered-list",
+				"value": "1. Use third-party video processing tools. 2. Store in Cloud SQL. 3. Process with App Engine. 4. Implement basic filters. 5. Manual quality checks."
+			},
+			{
+				"type": "numbered-list",
+				"value": "1. Use Cloud Storage for videos. 2. Process with Dataflow. 3. Apply basic transformations. 4. Store results in BigQuery. 5. Deploy on GKE."
+			}
+		],
+		"media": null,
+		"correct_answer": [
+			{
+				"type": "numbered-list",
+				"value": "1. Implement Veo for video processing and effects. 2. Use Video Intelligence API for content analysis. 3. Integrate with Vertex AI for custom features. 4. Deploy on Cloud Run for scalability. 5. Use Cloud Storage for video management."
+			}
+		],
+		"explanation": "This sequence combines Veo's advanced video processing capabilities with Google Cloud's AI services to create a comprehensive video editing platform with AI-powered features."
+	},
+	{
+		"question": "Your organization is developing an AI-powered image generation and editing service. You need to implement a solution that can handle both creative image generation and professional editing capabilities.\n\n<b>Requirements include:</b>\n\n- Text-to-image generation<br/>- Advanced image editing features<br/>- Style transfer capabilities<br/>- High-resolution output support\n\nWhat sequence of steps would you implement to create the most effective solution?",
+		"type": "multiple_choice",
+		"required": true,
+		"choices": [
+			{
+				"type": "numbered-list",
+				"value": "1. Implement ImageFX for core functionality. 2. Use Imagen for advanced generation tasks. 3. Integrate with Vertex AI for custom models. 4. Deploy on Cloud Run for scalability. 5. Implement Cloud Storage for image management."
+			},
+			{
+				"type": "numbered-list",
+				"value": "1. Use basic image processing libraries. 2. Store in Cloud Storage. 3. Process with Cloud Functions. 4. Deploy on App Engine. 5. Manual image editing."
+			},
+			{
+				"type": "numbered-list",
+				"value": "1. Implement Vision AI. 2. Use Cloud Storage. 3. Process with Dataflow. 4. Basic image filters. 5. Deploy on Compute Engine."
+			},
+			{
+				"type": "numbered-list",
+				"value": "1. Use third-party image tools. 2. Store in Cloud SQL. 3. Process with GKE. 4. Basic transformations. 5. Manual quality checks."
+			}
+		],
+		"media": null,
+		"correct_answer": [
+			{
+				"type": "numbered-list",
+				"value": "1. Implement ImageFX for core functionality. 2. Use Imagen for advanced generation tasks. 3. Integrate with Vertex AI for custom models. 4. Deploy on Cloud Run for scalability. 5. Implement Cloud Storage for image management."
+			}
+		],
+		"explanation": "This sequence leverages Google Cloud's advanced image generation and editing capabilities through ImageFX and Imagen, while providing a scalable architecture for handling various image processing tasks."
+	},
+	{
+		"question": "You are implementing an enterprise-grade AI solution that needs to handle document processing, analysis, and information extraction at scale.\n\n<b>The system requirements include:</b>\n\n- Automated document processing<br/>- Multiple document format support<br/>- Intelligent data extraction<br/>- High accuracy in text recognition\n\nWhich sequence of implementation steps would provide the most robust solution?",
+		"type": "multiple_choice",
+		"required": true,
+		"choices": [
+			{
+				"type": "numbered-list",
+				"value": "1. Implement Document AI for core processing. 2. Use Vertex AI for custom extraction models. 3. Integrate with Cloud Natural Language for advanced analysis. 4. Deploy on Cloud Run for scalability. 5. Store results in BigQuery for analysis."
+			},
+			{
+				"type": "numbered-list",
+				"value": "1. Use OCR libraries. 2. Store in Cloud Storage. 3. Process with Cloud Functions. 4. Manual data extraction. 5. Store in Cloud SQL."
+			},
+			{
+				"type": "numbered-list",
+				"value": "1. Implement basic text extraction. 2. Use Cloud Storage. 3. Process with App Engine. 4. Basic data parsing. 5. Store in Firestore."
+			},
+			{
+				"type": "numbered-list",
+				"value": "1. Use third-party document tools. 2. Store in Cloud SQL. 3. Process with GKE. 4. Manual verification. 5. Basic reporting."
+			}
+		],
+		"media": null,
+		"correct_answer": [
+			{
+				"type": "numbered-list",
+				"value": "1. Implement Document AI for core processing. 2. Use Vertex AI for custom extraction models. 3. Integrate with Cloud Natural Language for advanced analysis. 4. Deploy on Cloud Run for scalability. 5. Store results in BigQuery for analysis."
+			}
+		],
+		"explanation": "This sequence combines Document AI's powerful document processing capabilities with Vertex AI and Natural Language processing, creating a comprehensive solution for enterprise document processing and analysis."
+	}
+]

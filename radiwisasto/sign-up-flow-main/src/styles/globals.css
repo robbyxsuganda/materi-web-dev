@@ -1,0 +1,9 @@
+* {
+  font-family: var(--font-poppins);
+}
+
+html,
+body {
+  margin: 0;
+  background-color: #e4d9e7;
+}

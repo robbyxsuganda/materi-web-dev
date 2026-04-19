@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GAME COLLECTION</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&display=swap');
+
+        body {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+
+        .neo-shadow {
+            box-shadow: 8px 8px 0px #000000;
+        }
+
+        .neo-shadow-small {
+            box-shadow: 4px 4px 0px #000000;
+        }
+    </style>
+</head>
+
+<body class="bg-yellow-300 min-h-screen p-6 max-w-7xl mx-auto">
+    <!-- Header -->
+    <div class="flex justify-between items-center bg-white border-4 border-black neo-shadow mb-8 p-6">
+        <h1 class="text-4xl font-bold text-black mb-2">GAMES COLLECTION</h1>
+        <a href="/games/add"
+            class="inline-block bg-green-400 border-4 border-black neo-shadow-small px-6 py-3 text-black font-bold text-lg hover:translate-x-1 hover:translate-y-1 hover:shadow-none transition-all duration-200">
+            + ADD NEW GAME
+        </a>
+    </div>
+
+    <!-- Games Table -->
+    <div class="bg-white border-4 border-black neo-shadow overflow-hidden">
+        <div class="bg-black text-white p-4">
+            <h2 class="text-2xl font-bold">GAME LIST</h2>
+        </div>
+
+        <!-- Search Form -->
+        <div class="bg-cyan-400 border-b-4 border-black p-6">
+            <form action="/games?search" method="GET" class="flex flex-col sm:flex-row gap-4">
+                <div class="flex-1">
+                    <input type="text" name="search" placeholder="Search games by name..."
+                        class="w-full p-4 text-lg font-bold text-black bg-white border-4 border-black focus:outline-none focus:ring-0 focus:border-black"
+                        value="">
+                </div>
+                <button type="submit"
+                    class="bg-purple-400 border-4 border-black neo-shadow-small px-8 py-4 text-black font-bold text-lg hover:translate-x-1 hover:translate-y-1 hover:shadow-none transition-all duration-200 whitespace-nowrap">
+                    SEARCH
+                </button>
+                <a href="/games"
+                    class="inline-block bg-gray-400 border-4 border-black neo-shadow-small px-8 py-4 text-black font-bold text-lg hover:translate-x-1 hover:translate-y-1 hover:shadow-none transition-all duration-200 text-center whitespace-nowrap">
+                    CLEAR
+                </a>
+            </form>
+        </div>
+
+        <!-- Table -->
+        <div class="overflow-x-auto">
+            <table class="w-full">
+                <thead class="bg-pink-400 border-b-4 border-black">
+                    <tr>
+                        <th class="border-r-4 border-black p-4 text-left font-bold text-black">GAME</th>
+                        <th class="border-r-4 border-black p-4 text-left font-bold text-black">RELEASE DATE</th>
+                        <th class="border-r-4 border-black p-4 text-left font-bold text-black">DEVELOPER</th>
+                        <th class="border-r-4 border-black p-4 text-left font-bold text-black">GENRE</th>
+                        <th class="p-4 text-left font-bold text-black">ACTIONS</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- data 1 -->
+                    <tr
+                        class="bg-purple-100 border-b-2 border-black hover:bg-orange-200 transition-colors duration-200">
+                        <td class="border-r-2 border-black p-4">
+                            <div class="flex items-center space-x-3">
+                                <img src="https://blog.rrqtopup.com/wp-content/uploads/2024/05/fy3tj50qp4h3srq6wv-1708420333152%E8%8B%B1%E8%AF%AD.jpg"
+                                    alt="Wuwa"
+                                    class="w-16 h-16 object-cover border-2 border-black rounded-none bg-gray-200">
+                                <div>
+                                    <div class="font-bold text-black text-lg">
+                                        Wuthering Waves
+                                    </div>
+                                </div>
+                            </div>
+                        </td>
+                        <td class="border-r-2 border-black p-4 font-bold text-black">
+                            2024-05-15
+                        </td>
+                        <td class="border-r-2 border-black p-4 font-bold text-black">
+                            Kuro Game
+                        </td>
+                        <td class="border-r-2 border-black p-4">
+                            <span class="bg-cyan-300 border-2 border-black px-3 py-1 text-black font-bold text-sm">
+                                Action RPG
+                            </span>
+                        </td>
+                        <td class="p-4">
+                            <div class="flex space-x-2">
+                                <a
+                                    class="bg-blue-400 border-2 border-black px-3 py-1 text-black font-bold text-sm hover:translate-x-1 hover:translate-y-1 transition-transform duration-200">
+                                    DETAIL
+                                </a>
+                                <a
+                                    class="bg-orange-400 border-2 border-black px-3 py-1 text-black font-bold text-sm hover:translate-x-1 hover:translate-y-1 transition-transform duration-200">
+                                    EDIT
+                                </a>
+                                <a
+                                    class="bg-orange-400 border-2 border-black px-3 py-1 text-black font-bold text-sm hover:translate-x-1 hover:translate-y-1 transition-transform duration-200">
+                                    DELETE
+                                </a>
+                            </div>
+                        </td>
+                    </tr>
+
+                    <!-- data 2 -->
+                    <tr class="bg-blue-100 border-b-2 border-black hover:bg-orange-200 transition-colors duration-200">
+                        <td class="border-r-2 border-black p-4">
+                            <div class="flex items-center space-x-3">
+                                <img src="https://blog.rrqtopup.com/wp-content/uploads/2024/05/fy3tj50qp4h3srq6wv-1708420333152%E8%8B%B1%E8%AF%AD.jpg"
+                                    alt="Wuwa"
+                                    class="w-16 h-16 object-cover border-2 border-black rounded-none bg-gray-200">
+                                <div>
+                                    <div class="font-bold text-black text-lg">
+                                        Wuthering Waves
+                                    </div>
+                                </div>
+                            </div>
+                        </td>
+                        <td class="border-r-2 border-black p-4 font-bold text-black">
+                            2024-05-15
+                        </td>
+                        <td class="border-r-2 border-black p-4 font-bold text-black">
+                            Kuro Game
+                        </td>
+                        <td class="border-r-2 border-black p-4">
+                            <span class="bg-cyan-300 border-2 border-black px-3 py-1 text-black font-bold text-sm">
+                                Action RPG
+                            </span>
+                        </td>
+                        <td class="p-4">
+                            <div class="flex space-x-2">
+                                <a
+                                    class="bg-blue-400 border-2 border-black px-3 py-1 text-black font-bold text-sm hover:translate-x-1 hover:translate-y-1 transition-transform duration-200">
+                                    DETAIL
+                                </a>
+                                <a
+                                    class="bg-orange-400 border-2 border-black px-3 py-1 text-black font-bold text-sm hover:translate-x-1 hover:translate-y-1 transition-transform duration-200">
+                                    EDIT
+                                </a>
+                                <form>
+                                    <button
+                                        class="bg-orange-400 border-2 border-black px-3 py-1 text-black font-bold text-sm hover:translate-x-1 hover:translate-y-1 transition-transform duration-200">
+                                        DELETE
+                                    </button>
+                                </form>
+                            </div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- IF NO GAME FOUND -->
+        <div class="p-12 text-center">
+            <div class="text-6xl mb-4">🎲</div>
+            <h3 class="text-2xl font-bold text-black mb-2">NO GAMES FOUND!</h3>
+            <a href="/games/add"
+                class="bg-green-400 border-4 border-black neo-shadow-small px-6 py-3 text-black font-bold text-lg hover:translate-x-1 hover:translate-y-1 hover:shadow-none transition-all duration-200 inline-block">
+                ADD YOUR FIRST GAME
+            </a>
+        </div>
+    </div>
+
+    <br>
+
+    <!-- Game Detail -->
+    <div class="flex flex-col justify-center bg-white border-4 border-black neo-shadow">
+        <!-- Game Header -->
+        <div class="bg-purple-400 border-b-4 border-black p-6">
+            <h2 class="text-3xl font-bold text-black">
+                Wuthering Waves
+            </h2>
+        </div>
+
+        <!-- Game Content -->
+        <div class="p-6">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <!-- Game Image -->
+                <div class="space-y-6">
+                    <div class="bg-pink-200 border-4 border-black p-4 h-full">
+                        <h3 class="text-xl font-bold text-black mb-4">GAME ARTWORK</h3>
+                        <div class="bg-gray-100 border-2 border-black p-2">
+                            <img src="https://blog.rrqtopup.com/wp-content/uploads/2024/05/fy3tj50qp4h3srq6wv-1708420333152%E8%8B%B1%E8%AF%AD.jpg"
+                                alt="Wuwa" class="w-full h-64 object-cover border-2 border-black bg-gray-200">
+                        </div>
+
+                        <!-- Back Button -->
+                        <div class="mt-9">
+                            <a href="/games"
+                                class="inline-block bg-gray-400 border-4 border-black neo-shadow-small px-6 py-3 text-black font-bold text-lg hover:translate-x-1 hover:translate-y-1 hover:shadow-none transition-all duration-200">
+                                ← BACK TO GAMES
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Game Information -->
+                <div class="space-y-6">
+                    <!-- Basic Info -->
+                    <div class="bg-blue-200 border-4 border-black p-4">
+                        <h3 class="text-xl font-bold text-black mb-4">BASIC INFO</h3>
+                        <div class="space-y-3">
+                            <div class="bg-white border-2 border-black p-3">
+                                <span class="font-bold text-black">GAME TITLE:</span>
+                                <p class="text-lg text-black mt-1">
+                                    Wuthering Waves
+                                </p>
+                            </div>
+                            <div class="bg-white border-2 border-black p-3">
+                                <span class="font-bold text-black">RELEASE DATE:</span>
+                                <p class="text-lg text-black mt-1">
+                                    2024
+                                </p>
+                            </div>
+                            <div class="bg-white border-2 border-black p-3">
+                                <span class="font-bold text-black">DEVELOPER:</span>
+                                <p class="text-lg text-black mt-1">
+                                    Kuro Games
+                                </p>
+                            </div>
+                            <div class="bg-white border-2 border-black p-3">
+                                <span class="font-bold text-black">GENRE:</span>
+                                <div class="mt-2">
+                                    <span
+                                        class="bg-cyan-300 border-2 border-black px-4 py-2 text-black font-bold text-lg inline-block">
+                                        Action RPG
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <br>
+
+    <!-- Add Game Form -->
+    <div class="bg-white border-4 border-black neo-shadow">
+        <!-- Form Header -->
+        <div class="bg-green-400 border-b-4 border-black p-6">
+            <h2 class="text-3xl font-bold text-black">ADD NEW GAME</h2>
+        </div>
+
+        <!-- Form Content -->
+        <div class="p-8">
+            <!-- Display Errors -->
+            <div class="bg-red-400 border-4 border-black p-4 mb-4">
+                <h3 class="font-bold text-black">VALIDATION INPUT:</h3>
+                <ul class="list-disc list-inside text-black">
+                    <li>
+                        error
+                    </li>
+                </ul>
+            </div>
+
+            <form action="/games/add" method="POST" class="space-y-6">
+                <!-- Game Name -->
+                <div class="bg-pink-200 border-4 border-black p-6">
+                    <label for="name" class="block text-xl font-bold text-black mb-4">GAME NAME</label>
+                    <input type="text" id="name" name="name"
+                        class="w-full p-4 text-lg font-bold text-black bg-white border-4 border-black focus:outline-none focus:ring-0 focus:border-black"
+                        placeholder="Enter game name...">
+                </div>
+
+                <!-- Game Image URL -->
+                <div class="bg-blue-200 border-4 border-black p-6">
+                    <label for="gameImg" class="block text-xl font-bold text-black mb-4">GAME IMAGE URL</label>
+                    <input type="url" id="gameImg" name="gameImg"
+                        class="w-full p-4 text-lg font-bold text-black bg-white border-4 border-black focus:outline-none focus:ring-0 focus:border-black"
+                        placeholder="https://example.com/game-image.jpg">
+                </div>
+
+                <!-- Release Date -->
+                <div class="bg-purple-200 border-4 border-black p-6">
+                    <label for="releaseDate" class="block text-xl font-bold text-black mb-4">RELEASE DATE</label>
+                    <input type="date" id="releaseDate" name="releaseDate"
+                        class="w-full p-4 text-lg font-bold text-black bg-white border-4 border-black focus:outline-none focus:ring-0 focus:border-black">
+                </div>
+
+                <!-- Developer -->
+                <div class="bg-orange-200 border-4 border-black p-6">
+                    <label for="developer" class="block text-xl font-bold text-black mb-4">DEVELOPER</label>
+                    <input type="text" id="developer" name="developer"
+                        class="w-full p-4 text-lg font-bold text-black bg-white border-4 border-black focus:outline-none focus:ring-0 focus:border-black"
+                        placeholder="Enter developer name...">
+                </div>
+
+                <!-- Genre -->
+                <div class="bg-cyan-200 border-4 border-black p-6">
+                    <label for="genre" class="block text-xl font-bold text-black mb-4">GENRE</label>
+                    <input type="text" id="genre" name="genre"
+                        class="w-full p-4 text-lg font-bold text-black bg-white border-4 border-black focus:outline-none focus:ring-0 focus:border-black"
+                        placeholder="e.g., Action RPG, Adventure, Strategy...">
+                </div>
+
+                <!-- Form Buttons -->
+                <div class="flex space-x-4 pt-6">
+                    <button type="submit"
+                        class="bg-green-400 border-4 border-black neo-shadow px-8 py-4 text-black font-bold text-xl hover:translate-x-1 hover:translate-y-1 hover:shadow-none transition-all duration-200">
+                        ADD GAME
+                    </button>
+
+                    <a href="/games"
+                        class="inline-block bg-red-400 border-4 border-black neo-shadow px-8 py-4 text-black font-bold text-xl hover:translate-x-1 hover:translate-y-1 hover:shadow-none transition-all duration-200">
+                        CANCEL
+                    </a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <br>
+
+    <!-- Edit Game Form -->
+    <div class="bg-white border-4 border-black neo-shadow">
+        <!-- Form Header -->
+        <div class="bg-green-400 border-b-4 border-black p-6">
+            <h2 class="text-3xl font-bold text-black">EDIT GAME</h2>
+        </div>
+
+        <!-- Form Content -->
+        <div class="p-8">
+            <form action="/games/edit/id" method="POST" class="space-y-6">
+                <!-- Game Name -->
+                <div class="bg-pink-200 border-4 border-black p-6">
+                    <label for="name" class="block text-xl font-bold text-black mb-4">GAME NAME</label>
+                    <input type="text" id="name" name="name"
+                        class="w-full p-4 text-lg font-bold text-black bg-white border-4 border-black focus:outline-none focus:ring-0 focus:border-black"
+                        placeholder="Enter game name...">
+                </div>
+
+                <!-- Game Image URL -->
+                <div class="bg-blue-200 border-4 border-black p-6">
+                    <label for="gameImg" class="block text-xl font-bold text-black mb-4">GAME IMAGE URL</label>
+                    <input type="url" id="gameImg" name="gameImg"
+                        class="w-full p-4 text-lg font-bold text-black bg-white border-4 border-black focus:outline-none focus:ring-0 focus:border-black"
+                        placeholder="https://example.com/game-image.jpg">
+                </div>
+
+                <!-- Release Date -->
+                <div class="bg-purple-200 border-4 border-black p-6">
+                    <label for="releaseDate" class="block text-xl font-bold text-black mb-4">RELEASE DATE</label>
+                    <input type="date" id="releaseDate" name="releaseDate"
+                        class="w-full p-4 text-lg font-bold text-black bg-white border-4 border-black focus:outline-none focus:ring-0 focus:border-black">
+                </div>
+
+                <!-- Developer -->
+                <div class="bg-orange-200 border-4 border-black p-6">
+                    <label for="developer" class="block text-xl font-bold text-black mb-4">DEVELOPER</label>
+                    <input type="text" id="developer" name="developer"
+                        class="w-full p-4 text-lg font-bold text-black bg-white border-4 border-black focus:outline-none focus:ring-0 focus:border-black"
+                        placeholder="Enter developer name...">
+                </div>
+
+                <!-- Genre -->
+                <div class="bg-cyan-200 border-4 border-black p-6">
+                    <label for="genre" class="block text-xl font-bold text-black mb-4">GENRE</label>
+                    <input type="text" id="genre" name="genre"
+                        class="w-full p-4 text-lg font-bold text-black bg-white border-4 border-black focus:outline-none focus:ring-0 focus:border-black"
+                        placeholder="e.g., Action RPG, Adventure, Strategy...">
+                </div>
+
+                <!-- Form Buttons -->
+                <div class="flex space-x-4 pt-6">
+                    <button type="submit"
+                        class="bg-green-400 border-4 border-black neo-shadow px-8 py-4 text-black font-bold text-xl hover:translate-x-1 hover:translate-y-1 hover:shadow-none transition-all duration-200">
+                        EDIT GAME
+                    </button>
+
+                    <a href="/games"
+                        class="inline-block bg-red-400 border-4 border-black neo-shadow px-8 py-4 text-black font-bold text-xl hover:translate-x-1 hover:translate-y-1 hover:shadow-none transition-all duration-200">
+                        CANCEL
+                    </a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="mt-8 text-center">
+        <div class="bg-black text-white border-4 border-black neo-shadow p-4">
+            <p class="font-bold">Demo for Express,EJS and Middleware</p>
+        </div>
+    </div>
+</body>
+
+</html>
